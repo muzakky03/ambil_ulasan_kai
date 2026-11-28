@@ -1,4 +1,28 @@
 content,score,at,label_asli,sentiment_predicted
+dulu oke knp susah buat pesan tiket ka lokal ga terus,2,2026-11-27 23:26:07,negative,negative
+app,5,2026-11-27 23:12:10,positive,negative
+user friendly,5,2026-11-27 22:42:12,positive,positive
+min knpa dri semalam gak pesan tiket data not valid mulu,5,2026-11-27 22:08:21,positive,negative
+nyampe stasiun jam kuota prameks habiss jam segitu ga kereta jogja waktu dekat,1,2026-11-27 22:08:06,negative,negative
+baik,5,2026-11-27 22:00:34,positive,positive
+aplikasi membantu perjalanan,5,2026-11-27 21:51:47,positive,positive
+aplikasi gajelas mau pesen gangguan teruss,1,2026-11-27 21:23:20,negative,negative
+aplikasi ga jelas mau ganti pin kaipay ga terus ngirim email ga masuk masuk cs nya chat ga balesan jelek pol padahal urgent banget,1,2026-11-27 20:53:19,negative,negative
+gajelas eror mulu tailah pancet ae eror gajelas,1,2026-11-27 19:32:55,negative,negative
+semoga lancar sukses,5,2026-11-27 18:36:09,positive,positive
+lovee bangetttttt sama kai,5,2026-11-27 17:52:18,positive,positive
+pemesanan kai lokal sering error udah mantengin tengah malem buat tiket minggu depannya giliran dibuka error ga muncul jadwalnya,1,2026-11-27 17:29:30,negative,negative
+gak mesen ticket ginii gagall mulu aduhhh,1,2026-11-27 16:56:56,negative,negative
+gambar rute jalurnya komuter line kok gabisa akses woy,1,2026-11-27 16:50:37,negative,negative
+mantap nih aplikasi nya mudah digunakan,5,2026-11-27 11:55:05,positive,positive
+mantap,5,2026-11-27 11:45:46,positive,positive
+cepat mudah pesan tiket,5,2026-11-27 11:14:58,positive,positive
+clear data clear cache baru lancar bintang,5,2026-11-27 09:43:44,positive,positive
+bagus,5,2026-11-27 07:55:07,positive,positive
+aplikasi yg sangat membantu memesan tiket kai bisa pesen makan mantap deh pokoknya,5,2026-11-27 07:02:42,positive,positive
+sangat sangat membantu untuk memesan tiket kereta cuma kadang kadang bug eror didalam aplikasi nya,5,2026-11-27 06:18:35,positive,positive
+refund tiket dana pengembalian nya lama say harap seminggu maksimal,2,2026-11-27 05:38:59,negative,negative
+sangat mudah pesenan tiket kereta,5,2026-11-27 05:37:58,positive,positive
 mantap kembangkan min biar ga kendala,5,2026-11-27 01:05:02,positive,positive
 tdk,1,2026-11-27 00:12:18,negative,negative
 rasanya tdk adil penjual jasa konsumen dlm pembelian tiket cepat segera punya limit waktu utk konsumen melalui proses birokrasi yg ribet dlm pembatalan tiket,5,2026-11-26 19:15:46,positive,negative
@@ -18,7 +42,6 @@ sudah update jadi member basic januari skrg minta update saya dapat beli tiket k
 habis perbaru malah gk pesan tiket gmn ni aplikasi ni,1,2026-11-26 07:54:28,negative,negative
 menjengkelkan tgl berapa class apapun selalutidak temukan jadwal keberangkatan kereta bahkan utk verifikasi otp papan ketik malah force close klo begini apa gunanya aplikasi cuman jadi sampah memori hp,1,2026-11-26 05:30:53,negative,negative
 ga login bos,5,2026-11-26 05:28:55,positive,negative
-para wni seluruh nkri mulai saat sadarlah bahwasanya pt kai bukan di kuasai bumn negara indonesia yajud majud oligarki china itu selalu mendesak semua mengunakan aplikasi sistem dipermainkan awalnya angka palsunya mb sekarang naik menjadi mb aslinya mb dipakai mending jalan kaki km x km bersepedah km x km menyehatkan badan,1,2026-11-26 03:14:24,negative,negative
 josjis,4,2026-11-26 02:56:57,positive,positive
 apk jelek mau beli tiket gk terus,1,2026-11-26 02:17:06,negative,negative
 makin kesini makin jelek performa nya udah bener pakai native sekarang pake hybrid tujuan gps wajib aktif buat apa coba jadi boros baterai kesulitan akses field form diklik berkali android keyboardnya gk muncul jwt expired kgk handlingnya kyknya jadi makin kacau aja,1,2026-11-26 01:11:36,negative,negative
@@ -1441,7 +1464,6 @@ aplikasi sangat membantu sekali tingkat mobilitas yg sangat padat,5,2026-09-22 0
 sangat membantu sekali,5,2026-09-22 01:57:25,positive,positive
 aplikasi bagus,5,2026-09-22 01:48:59,positive,positive
 bagus udah ga lemot kaya dulu,5,2026-09-22 01:34:09,positive,negative
-nice service,5,2026-09-22 01:30:25,positive,positive
 sangat membantu perjalanan darat nyaman bersih cepat,5,2026-09-22 01:29:50,positive,positive
 pemesanan kereta lokal ditambah dong wilayah jatim surabaya sekitarnya lumayan lho menghemat waktu tenaga harus antri loket,5,2026-09-22 01:10:53,positive,positive
 pelayanan sarana prasarananya semakin lama semakin bagus,5,2026-09-22 00:26:03,positive,positive
@@ -2795,24 +2817,3 @@ puas,1,2026-08-02 14:08:25,negative,positive
 aplikasi menyebalkan minta upgrade mulu udh upgrade eh minta upgrade lg begitulah akhirnya bikin emosi,2,2026-08-02 13:25:22,negative,negative
 sangat membantu mempermudah yg sedang merencanakan perjalanan kereta api,5,2026-08-02 12:12:51,positive,positive
 bayar ovo jadi praktis,5,2026-08-02 12:12:30,positive,positive
-kenapa tiba tiba bisa pesan tiket rute tersedia mohon perbaiki ini satu satu nya aplikasi kai yg mempermudah pembelian tiket,2,2026-08-02 10:41:26,negative,negative
-keren,5,2026-08-02 09:03:50,positive,positive
-aplikasi dapat i gunakkan kompeten bila memesan tiket selalu muncul notiif merahh data sesuai padahal data dimasukkan akun sesuai payah hapus aja aplikasi dari google play buat apa terbitkan bila tidak dapat digunakan kai melehoyyyy padahal akun baru akun bapak,1,2026-08-02 09:00:21,negative,negative
-aplikasi sangat membantu harus antri,5,2026-08-02 08:06:04,positive,positive
-apk apaan sih daftar udah masukin kata sandi salah trus lupa kata sandi udah benar ganti pas mau masuk salah gmna sihh apk kai gajelass bngettt,1,2026-08-02 07:23:28,negative,negative
-better kaya dulu ditiap pesen tiket dpt no bangku soalnya kalo gini case nya jadi udah pesen jauh hari tetep gadapet tempat duduk kalo awalnya udah banyak penumpang duduk walaupun tertera tiketnya kursi,1,2026-08-02 06:47:46,negative,negative
-p u a s,5,2026-08-02 04:53:03,positive,positive
-sangat terbentuknya terima kasih,5,2026-08-02 03:27:13,positive,positive
-pagi tolong bantu ka pesan tiket karna booking ganda padahal memesan apapun bulan,1,2026-08-02 02:48:27,negative,positive
-bagus mudah gunakan,5,2026-08-02 02:33:54,positive,positive
-bagus,5,2026-08-02 01:54:06,positive,positive
-cukup bagus saran pihan nama stasiun lbh mudah harus tepat persis,5,2026-08-02 01:20:27,positive,positive
-mempermudah pemesanan tiket juga memilih kursi yg diiinginkan,5,2026-08-02 00:35:23,positive,positive
-sangat bagus,5,2026-08-01 23:47:48,positive,positive
-gak pesen tiket sering error,1,2026-08-01 14:09:12,negative,negative
-baik,5,2026-08-01 13:41:15,positive,positive
-siap,5,2026-08-01 12:18:18,positive,positive
-mantap,5,2026-08-01 11:56:22,positive,positive
-sangat membantu sekali,5,2026-08-01 10:36:28,positive,positive
-sgt bermanfaat,5,2026-08-01 10:14:57,positive,positive
-sering eror,4,2026-08-01 09:21:55,positive,negative
