@@ -1,4 +1,37 @@
 content,score,at,label_asli,sentiment_predicted
+bisa input keyboard bisa ketik versi terbaru jadi scrol satu satu,1,2026-12-04 22:24:00,negative,positive
+di perbaiki aplikasinya udah berkali kali coba pesan tiket mental terus,2,2026-12-04 22:01:54,negative,positive
+ribet dikit buat its oky,5,2026-12-04 22:01:41,positive,negative
+pembayaran pemesanan nya cepat ringkas jadi gampang buat booking,5,2026-12-04 18:01:44,positive,positive
+bagus,5,2026-12-04 14:51:04,positive,positive
+bagud,5,2026-12-04 12:30:12,positive,positive
+aplikasi paling berat sedunia,1,2026-12-04 11:59:49,negative,positive
+umum access kai sangat membantu merencanakan perjalanan sangat setidaknya bln tahun terakhir sempat gundah plikasinya tdk bs diakses waktu lumayan lama smg depan kai lbh mantap,5,2026-12-04 11:44:53,positive,positive
+koq error trus aplikasinya ktnya lg pemeliharaan tp koq sampe berhari hari sy mau pesan tiket kereta jd bisa hrsnya klo pemeliharaan cukup jam selesai krn kereta api merupakan publik service jd kacau smua rencana perjalanan amatiran,1,2026-12-04 11:35:10,negative,positive
+tepat waktu tertib bersih,5,2026-12-04 10:22:23,positive,positive
+proses pembatalan tiket sangat ribet,1,2026-12-04 10:11:15,negative,positive
+proses pembatalan tiket stasiun bangil pasuruan sangat ribet pelayanan memuaskan,1,2026-12-04 10:10:08,negative,positive
+pesen tiket gangguan mulu ya,1,2026-12-04 09:26:58,negative,negative
+servernya sering bgt eror too heavy gt bilangnya perbaikin dong makin lama bukannya makin malah makin ga bs gunain,1,2026-12-04 09:14:45,negative,negative
+kenapa mau ngetik pencarian stasiun gak bisa keyboardnya gak mau muncul ku kira cuma hpku aja eh pas dicoba pake hp suami sama kan jadi susah milih stasiunnya manual,1,2026-12-04 08:48:48,negative,negative
+cepat mudah gunakan,5,2026-12-04 08:00:05,positive,positive
+bagus memuaskan,5,2026-12-04 07:44:46,positive,positive
+udah seminggu erorr terus gimana sih nih aplikasi,1,2026-12-04 07:32:20,negative,negative
+bad,2,2026-12-04 07:12:47,negative,positive
+diperbaharui bukannye mangkin ajib malah aneh mau login ae kga admin dibenerin dong kan klw mau pesen jdi susah lgi ga satset satset,1,2026-12-04 07:12:09,negative,negative
+bagus,5,2026-12-04 07:10:06,positive,positive
+kok pas mau pesan tiket selalu eror,1,2026-12-04 06:40:26,negative,negative
+sepurnya datangnya telat teruss bikin muak ajaaa,1,2026-12-04 06:27:46,negative,positive
+semenjak update terbaru ntah sering error mau pesen tiket keluar ga jelas tiba error padahal sinyal bagus mohon diperbaiki sistemnya,1,2026-12-04 06:21:03,negative,negative
+aplikasi bermasalah pakai hp juga sama mohon segera diperbaiki,2,2026-12-04 06:07:29,negative,positive
+good job,5,2026-12-04 05:30:28,positive,positive
+tidak pesan tiket lewat aplikasi padahal sebelumnya bisa aplikasi eror terus,1,2026-12-04 04:37:22,negative,negative
+praktis mudah cepat akurat at murah,5,2026-12-04 03:31:30,positive,positive
+bagus banget,5,2026-12-04 03:19:35,positive,positive
+go show semarang jarang,1,2026-12-04 02:25:57,negative,positive
+kereta tiap hari kok gk pernah pas jam kedatangan mikir orang kerja terlambat,1,2026-12-04 02:21:02,negative,negative
+kenapa tiket udah dipesan bisa dilihat riwayat transaksi tolonglah diperbaiki jangan pas keberangkatan susah diakses,2,2026-12-04 01:56:46,negative,negative
+apk apaan mau pesan tp asik error apk pemerintah kalah sm swasta,1,2026-12-04 01:42:40,negative,negative
 sangat bagus,5,2026-12-04 00:44:21,positive,positive
 praktis,5,2026-12-04 00:05:11,positive,positive
 tuan nyonya kai pergantian jadwal malah buat susah customer diawal pagi comuter line semestinya cikarang via manggarai jgn senin bekasi terserah dijam sore jam jam bandan angke via manggarai wajib diselingi bekasi contoh cikarang bekasi cikarang bekasi cikarang jadi customer terangkut semua sekarang malah bekasi semuanya cikarang dibuat malam mau penumpukkan penumpang kranji bekasi bludak ga pantas,1,2026-12-03 23:58:58,negative,negative
@@ -49,7 +82,6 @@ kamu kalau gak seneng suruh orang berhenti tiap stasiun pondok ranji jurang mang
 bolak balik disuruh logan login terus habis malah disuspen jam katanya terlalu banyak request,2,2026-12-03 00:31:34,negative,negative
 mudah cepat akurat,5,2026-12-03 00:21:52,positive,positive
 aplikasinya menyimpan daftar penumpang baru terus gak bisa beli tiket kereta nya,1,2026-12-03 00:08:42,negative,negative
-kai access error ma anjiang,1,2026-12-03 00:08:21,negative,negative
 plikasinya sdh bisa digunakan,1,2026-12-02 18:06:23,negative,negative
 aplikasi ga jelas sering nge bug loading pesan tiket lama sekali ampassss,1,2026-12-02 16:46:58,negative,negative
 ini tiba hp tidak kompetibel yahh padahal baru pake,5,2026-12-02 16:43:46,positive,negative
@@ -2788,36 +2820,3 @@ keren,5,2026-08-07 03:47:20,positive,positive
 jangan pilih pilih penumpanglah mau pesan tiket kereta katanya nama sudah memesan jelas ada saya memesan tiket kereta tungguin menit seperti endingnya pas udah jam baru mau pesen tiket udah ambil orang semua permainan sistemnya bener bener ga adil,1,2026-08-07 03:31:10,negative,negative
 sangat mudah digunakan sangat membantu beli tiket rumah,5,2026-08-07 02:35:57,positive,positive
 halo kai minta ini mau masuk aplikasi ndak alasannya sedang gangguan padahal aku masuk via web jadi keganggu mau tunjukin tiket petugas mohon bantuannya min,5,2026-08-07 02:31:07,positive,positive
-busuk banget aplikasi lama prosesnya,4,2026-08-07 01:57:44,positive,negative
-aplikasi sangat membantu pembelian tiket kereta api,5,2026-08-07 01:22:51,positive,positive
-mau daftar member basic kok bikin capek om tiap kali mau liat kode otp bahkan melalui notifikasi aja malah beranda waktu balik mau isi otp,1,2026-08-07 00:30:05,negative,negative
-susah banget jadi member basic katanya salah email udah dibenerin katanya nomor telepon udah digunakan jadi mana baiknya aplikasi ribett,1,2026-08-07 00:14:03,negative,negative
-praktis mudah,5,2026-08-07 00:01:06,positive,positive
-maaf update ka lokal jatim pilih kursi tidak update harusnya lebih baik kok malah kemunduran,2,2026-08-06 23:30:41,negative,positive
-keren,5,2026-08-06 23:11:59,positive,positive
-diperbarui sat pembelian tiket eror pembayaran ngebug,4,2026-08-06 22:48:57,positive,negative
-kai udh bayar tiket metode qris udh lunas ko pesanan ga masuk sampe waktu habis malah jadi dibatalin sama aplikasi nya ini mau konsul fitur cs yg jawab cuma bot gabisa ngasih solusi,1,2026-08-06 20:43:33,negative,negative
-diupdate malah sering error utk cek jadwal kereta tidak,1,2026-08-06 19:15:06,negative,negative
-di perbaiki sistem nya sore error terus beli tiket langsung antri lama ketinggalan kereta,1,2026-08-06 17:59:40,negative,negative
-cek jadwal kereta antar kota lokal slalu load lama ga muncul jadwal keberangkatan udah hampir minggu kaya gini nyoba device tmn sm aja biasanya klo perbaikan info ga knp si,1,2026-08-06 17:46:52,negative,negative
-intensitas galat mau pesen kereta meningkatkan signifikan beberapa waktu belakang segera diperbaiki,2,2026-08-06 17:42:25,negative,positive
-lemott bgt servernya kai padahal buka apk lancar jaya kalo emang jaringan hp kenapa buka apk lancar jaya udah jelas server kai nya lemottt,1,2026-08-06 17:41:52,negative,negative
-aplikasi setiap update kok semakin berat dioptimalisasi aplikasi hapus fitur nggak kayak pop up pas awal buka aplikasi tu pop up ganggu banget kocak fokus aja fitur utamanya jangan buat buat fitur baru nggak penting,1,2026-08-06 17:29:58,negative,negative
-masih banyak orang mengeluhkan aplikasinya error tetep ngasih bintang heran liat ratingnya gak sebanding sama kinerja aplikasinya kualitas aplikasi kayak gini udah paling bener,1,2026-08-06 17:29:14,negative,negative
-kalo udah war tiket lemot banget ga jelas kebanyakan loadingnya sering eror tiba,1,2026-08-06 17:26:10,negative,negative
-eror terus eror terus,1,2026-08-06 17:19:57,negative,negative
-ngelag terus waktu war tiket,1,2026-08-06 17:17:38,negative,positive
-aplikasi sering down kalau pembelian tiket jam jam ramai,2,2026-08-06 17:17:22,negative,negative
-install login lama banget bahkan susah searching gagal terus ditunggu malam hari sama aja nyari tiket kai biar lebih murah ketimbang ecommerce non kai malah ga dipake sama sekali sekedar ngecek e tiket aja muter lama apa kena imbas efisiensi mbg ya nih kai sampe servernya anjlok mending aplikasi lama simpel ketimbang banyak terobosan ruwet bikin emosi,1,2026-08-06 17:16:31,negative,negative
-tinggal pembayaran lemot minta ampun,1,2026-08-06 17:13:35,negative,negative
-susah mesannya selalu error,1,2026-08-06 17:07:24,negative,negative
-please bug aplikasi dibenarin pnayaran doang show qris bisa,1,2026-08-06 17:05:40,negative,negative
-please mau pesen tiket aja loading kadang muncul kadang ga muncul pilihan tiketnya,1,2026-08-06 17:05:09,negative,negative
-baik sering kendala pas mau cetak tiket kolom tiket di dalem app selalu mengalami gangguan terjadi kesalahan,4,2026-08-06 16:54:01,positive,negative
-heran gw udah beli tiket nyaa eh pas cek tiket malah error mulu udah gitu saat pemesanan sinyal udah bagus di apk lemot bgt,1,2026-08-06 16:50:54,negative,negative
-tgl agustus jam mau beli tiket aplikasi slow respon smpai sya coba uninstal instal tetap kesulitan betli tiket menyebalkan,1,2026-08-06 16:49:03,negative,negative
-sangat membantu sekali,5,2026-08-06 16:43:03,positive,positive
-masa iya sekelas apk kai servernya sekacau semuanya lemot selalu banyak loading hal emang ga loading lama loading ditunggu hasilnya nihil endingnya eror harus keluar masuk apk lagii ayoo lahh diperbaiki servernya masa jelek ginii apk dipake banyak orang banyak orang bergantung apk kalau mau keluar kota loh semoga cepat perbaiki,1,2026-08-06 16:39:57,negative,negative
-aplikasi apaan tetep lemottt serverrr,1,2026-08-06 16:36:43,negative,negative
-aplikasi sepertinya semakin jelek cari kereta madiun kiaracondong madiun bandung masa tersedia kalo habis wajar semakin berharap kreta swasta menjadi pesaing,2,2026-08-06 16:31:16,negative,negative
-error terusssssss bapuk,1,2026-08-06 16:29:18,negative,negative
