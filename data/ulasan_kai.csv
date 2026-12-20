@@ -1,4 +1,37 @@
 content,score,at,label_asli,sentiment_predicted
+kai is the best lancar perjalananku,5,2026-12-19 20:49:14,positive,positive
+mantabs,5,2026-12-19 20:40:17,positive,positive
+gampang ngelag bosok aku ra iso balek gro koe,1,2026-12-19 17:44:25,negative,positive
+baik,5,2026-12-19 17:11:16,positive,positive
+sekalinya berhasil pesanan udah bayar eh malah nge bug ga keluar barcode pemesanan gimana,1,2026-12-19 17:10:44,negative,negative
+halaman tiket loading aja,1,2026-12-19 17:08:11,negative,negative
+aplikasi gak jelas mau booking susah,1,2026-12-19 17:04:39,negative,negative
+aplikasi ga jelas masa mau ubah jadwal ga,1,2026-12-19 15:39:30,negative,negative
+apk kaga jelas udah berapa kali masukin sandi yg bener salah terus,1,2026-12-19 14:37:39,negative,negative
+bagus,5,2026-12-19 13:39:09,positive,positive
+bagus,5,2026-12-19 13:27:28,positive,positive
+semenjak diupdate applikasinya menjadi lambat loading terus,4,2026-12-19 13:10:27,positive,negative
+lebih cepat mudah mendapatkan tiket kereta api,5,2026-12-19 12:29:23,positive,positive
+gajelas mau login malah dikeluarin terus gimana sih,1,2026-12-19 11:02:55,negative,negative
+alhamdulillah lebih baik,5,2026-12-19 10:19:25,positive,positive
+bagus,5,2026-12-19 10:19:14,positive,positive
+daftar member basic angel pollll,1,2026-12-19 10:14:15,negative,negative
+kemarin gak pesen tiket,1,2026-12-19 10:10:11,negative,positive
+mantap,5,2026-12-19 10:07:10,positive,positive
+terimakasih sangat membnatu sekali,5,2026-12-19 08:47:38,positive,positive
+oke,4,2026-12-19 07:54:25,positive,positive
+aplikasi jembut tolol,1,2026-12-19 05:54:04,negative,negative
+aplikasi nya ngelek bgt,1,2026-12-19 05:29:10,negative,negative
+good,5,2026-12-19 04:51:39,positive,positive
+gw ngisi saldo kmt disini nambah sama sekali,1,2026-12-19 03:20:17,negative,negative
+keyboard ga muncul hp,1,2026-12-19 02:57:20,negative,negative
+aplikasi error terus posisi login giliran mau pilih kereta malah arahkan halaman login berulang x akhirnya akun di lock jam,1,2026-12-19 02:03:28,negative,negative
+apk buka sama sekali masuk akun buat log out dibuka tidak bisa akhirnya uninstal download ulang hasilnya sama di buka tidak bisa bagaimana kau solusinya padahal lama pelanggan kai baru baru seperti sedih bener,1,2026-12-19 01:05:18,negative,negative
+mempermudah pemesanan tiket,4,2026-12-19 00:51:46,positive,positive
+susah banget mau ngetik pencarian stasiun keyboard gak mau kaluar yakali search satu satu,4,2026-12-19 00:49:18,positive,negative
+tlg perbaiki untuk opsi pembayaran tiket menggunakan aplikasi dana,4,2026-12-19 00:35:02,positive,negative
+aplikasi sangat bermanfaat,5,2026-12-18 23:37:22,positive,positive
+aplikasi sering eror logout sendiri pas mau masuk susah hari tiket gak muncul aplikasi padahal ada beli pake data tetap muncul terimakasih pak satpam yg membantu,1,2026-12-18 22:32:45,negative,negative
 di update malah menyulitkan pengguna,1,2026-12-18 17:26:44,negative,negative
 diperbaharui malah susah masuk k kai akses nya mau pesan tiket susah padahal sy sdh pakai kai akses sdh lama,1,2026-12-18 16:40:46,negative,positive
 kai gimana tiket yang di pesan bulan lalu koq ga muncul mana di ss lah kai perbaiki aplikasi nya buat pulang tanggal desember,1,2026-12-18 16:20:47,negative,negative
@@ -48,7 +81,6 @@ kenapa tahun lahir ganti sendiri dong kejelasanya,2,2026-12-17 14:32:19,negative
 good,5,2026-12-17 13:03:47,positive,positive
 aplikasinya busuk banget sumpah susah banget coba diperbaiki,1,2026-12-17 12:17:02,negative,negative
 lebih cepat lebih mudah,5,2026-12-17 11:54:42,positive,positive
-aplikasi access yg bandara nya kok ga ke soetta ya,2,2026-12-17 11:54:04,negative,negative
 blum pesen tiket cari udah eror aja apk udah log out login eror disaranin pesen kai acces apk eror mending tutup aja apk,1,2026-12-17 11:47:00,negative,negative
 aku lupa log in email nomor hp bagaimana cara masuk nya itu verifikasi ktp,1,2026-12-17 11:46:27,negative,negative
 kamu mau cek tiket siap emosi tiap mau buka aplikasi depan loket kai lemotnya sungguh luar biasa saran sc dulu jauh jauh hari sulit bayar dab bayar masuk tiket kagak masuk untung cuma,1,2026-12-17 11:45:18,negative,positive
@@ -260,7 +292,6 @@ bagus bepergian yg tepat waktu,4,2026-12-12 05:44:41,positive,positive
 papan ketik keluar sendiri smoga segera perbaikan,1,2026-12-12 05:35:26,negative,positive
 ,5,2026-12-12 05:24:16,positive,positive
 ,5,2026-12-12 05:08:44,positive,positive
-pelayanan cepat,5,2026-12-12 05:02:07,positive,positive
 keren kereta bengawan berangkat senin tiket hari sabtu,5,2026-12-12 04:35:30,positive,positive
 ,5,2026-12-12 03:21:32,positive,positive
 nice,5,2026-12-12 03:01:30,positive,positive
@@ -2800,33 +2831,3 @@ mahal kacau ancur negeri dulu biasa dibawah eror gaji juta rata,1,2026-08-20 17:
 punya akun tetap upgrade basic isi berkali kali gak upgrade dgn nomor hp yg terdaftar bikin ribet,1,2026-08-20 14:44:10,negative,negative
 bagus apk nya,5,2026-08-20 14:13:39,positive,negative
 kai access lebih mudah maju modern,5,2026-08-20 13:50:46,positive,positive
-mantab,5,2026-08-20 13:06:44,positive,positive
-tiket kelas ekonomi yg harga rb masa udah habis pdhl kebrangkatan tgl agustus aneh tiket sangat mahal bgt parah sih skrg pdhl mau dri jkarta pasar senen indramayu haurgeulis doank gila sih,1,2026-08-20 12:27:40,negative,negative
-udah bagus makin update malah sering log out terus bosan login,5,2026-08-20 11:02:48,positive,negative
-nih app akhir akhir sering stak gak smot digunakan,2,2026-08-20 10:50:37,negative,negative
-pembatalan tiket ku berhasil apk nya bodo stasiun keberangkatan dicari sama hasilnya beda untung teliti pihak kai lebih diperhatikan hasil pencarian nya ada beberapa tidak sesuai,5,2026-08-20 09:49:27,positive,negative
-support,1,2026-08-20 08:04:06,negative,negative
-data login hilang,1,2026-08-20 05:27:00,negative,positive
-kebanyakan delay ni company gawe yg bener lu bumn,1,2026-08-20 04:08:53,negative,negative
-aplikasi gak cek jadwal medan siantar medan tanjung balai ga jadwal bahkan bolak balik ganti hari sama pantesan kai ga maju,1,2026-08-20 03:07:03,negative,negative
-sangat membantu,5,2026-08-19 21:46:44,positive,positive
-sangat memuaskan pelanggan good job,5,2026-08-19 21:36:23,positive,positive
-ga di download jir,1,2026-08-19 17:06:48,negative,negative
-good,5,2026-08-19 15:06:56,positive,positive
-oke,5,2026-08-19 14:00:09,positive,positive
-,5,2026-08-19 12:33:46,positive,positive
-good,5,2026-08-19 12:23:33,positive,positive
-mantap pelayananya,5,2026-08-19 11:52:13,positive,positive
-oke banget,5,2026-08-19 11:11:17,positive,positive
-mudah praktis layanan lengkap sangat memuaskan,5,2026-08-19 11:07:29,positive,positive
-malah mogok kerja liat kode otp malah keluar apk malah disuruh login ulang,2,2026-08-19 10:47:40,negative,negative
-baguuuuuus,5,2026-08-19 10:23:31,positive,positive
-good aplikasi thanks kai semoga kedepan nyambung seluruh penjuru indonesia,5,2026-08-19 09:09:42,positive,positive
-sangat membatu,4,2026-08-19 08:28:42,positive,positive
-mantap,5,2026-08-19 06:18:47,positive,positive
-sangat membantu,5,2026-08-19 05:43:42,positive,positive
-alasannya apa hp xiomi x gak kompetable,2,2026-08-19 05:29:23,negative,negative
-baik kok,5,2026-08-19 03:55:15,positive,positive
-pelayanan bagus,5,2026-08-19 03:41:00,positive,positive
-sangat membantu buat pesan tiket kereta api rumah,5,2026-08-19 02:49:32,positive,positive
-kereta api perjalanan jakarta swmarang lebih nyaman tepat waktu pengalaman pernah ketinggalan kereta kali jalanan macet huuuu sedih beli tiket,5,2026-08-19 02:34:18,positive,positive
