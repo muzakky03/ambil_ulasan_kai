@@ -1,4 +1,39 @@
 content,score,at,label_asli,sentiment_predicted
+baik,5,2026-12-21 22:47:19,positive,positive
+,4,2026-12-21 22:21:45,positive,positive
+keyboard suka gabisaaa sisanya oke,2,2026-12-21 22:05:52,negative,positive
+yakali perjalanan lngsung pindah kereta gabisaaa,1,2026-12-21 17:55:51,negative,positive
+,5,2026-12-21 16:30:30,positive,positive
+susah benget blog masuknya berulang kali terus login login bikin yg mudah dong ngaksesnya udah ganti sandi beberapa kali gak masuk balik balik bikin lieur,1,2026-12-21 16:08:37,negative,negative
+hi min saldo tiba tiba berkurang sendiri sebelumnya transaksi menggunakan akun satunya lalu pindah akun masih mempunyai saldo sudah login saldo akun sudah login tiba tiba berkurang tadinya k menjadi k sama akun pertama pakai di tindak min,1,2026-12-21 15:14:48,negative,negative
+sangat efektif efisien terima kasih kai,5,2026-12-21 14:59:37,positive,positive
+manfaat berpergian pakai kereta,5,2026-12-21 14:39:48,positive,positive
+sangat mudah cepat,5,2026-12-21 14:05:32,positive,positive
+sering eror keyboard bermasaha selalubkembali kesal sendiri,1,2026-12-21 13:39:58,negative,negative
+bagus,5,2026-12-21 13:37:58,positive,positive
+mantappp,5,2026-12-21 13:18:30,positive,positive
+eror teruss,1,2026-12-21 13:07:23,negative,negative
+eror gw udh pesen tiket lupa gadi ss dlu terus skrang mau buka malah ga terus di uninstall login malah gabisa masuk terus mana besok mau berangkat urgent hadehhhh,1,2026-12-21 12:17:31,negative,negative
+bagus praktis,5,2026-12-21 11:43:49,positive,positive
+sangat membantu sekali,5,2026-12-21 10:50:32,positive,positive
+bagus,5,2026-12-21 10:09:51,positive,positive
+jelek clipboard nya naik turun ganggu banget,1,2026-12-21 09:20:58,negative,negative
+keyboard suka ketutup sendiri mau masukin otp malah ketutup aplikasinya kalau buat apss yg bener woi hire yg expert,1,2026-12-21 08:32:34,negative,negative
+aplikasi sangat membantu pemesanan tiket kereta api,5,2026-12-21 08:05:50,positive,positive
+good,5,2026-12-21 06:44:18,positive,positive
+kai access sangat memudah kan untuk pesan tiket kereta api perlu jauh datang stasiun cukup lewat hp sj sangat sukaa semua jd mudah trimakasih pt kai indonesia,5,2026-12-21 06:41:49,positive,positive
+keseringan pemeliharaan sistem,2,2026-12-21 06:38:57,negative,negative
+baik,4,2026-12-21 06:38:11,positive,positive
+sangat membantu,5,2026-12-21 06:11:03,positive,positive
+customer service kai top sihhh gercep langsung teratasi masalah akun ku,5,2026-12-21 05:45:28,positive,positive
+ribet nih aplikasi pt kai pesen web laptop gak di hp ngebug gak karuan pantes ga maju negara,1,2026-12-21 05:01:13,negative,negative
+pelayanan yg baik,5,2026-12-21 02:50:06,positive,positive
+ditingkat kan pengurangan masa pengembalian dana batal penumpang batal naik rb pengembalian nya seminggu kalo hari hari lah orang butuh,1,2026-12-21 02:35:20,negative,negative
+bagus pelayanan,5,2026-12-21 01:31:36,positive,positive
+diketik gk muncul keyboarnya bug banget,1,2026-12-21 01:31:29,negative,negative
+siipp,5,2026-12-21 01:14:36,positive,positive
+apknya lumayan buat mempermudah pembelian tiket via online cuma banyak riba nya ganti jadwal kena potongan cancel kena potongan mana nunggu hadeh,2,2026-12-21 01:12:10,negative,positive
+sangat membantu sekali,5,2026-12-21 00:23:03,positive,positive
 menu aplikasi sangat mudah sangat membantu,5,2026-12-21 00:15:44,positive,positive
 sangat membantu mudah digunakan,5,2026-12-21 00:10:57,positive,positive
 bisa daftar gangguan bagian kode otp tulisan nya sedang gangguan terus knpa yaa,2,2026-12-20 23:46:04,negative,negative
@@ -214,7 +249,6 @@ sangat eror bisa dibuka padahal sinyal lancar,1,2026-12-16 00:08:45,negative,neg
 error selalu,1,2026-12-15 22:54:29,negative,negative
 kereta sdh nyaman toilet nya bersih tingkatkan di pertahankan,5,2026-12-15 22:28:11,positive,positive
 kenapa pas buka tiket itu bisa trs pas cek riwayat transaksi tertulis transaksi maksud e gimana merugikan bgt mana skrg blm ada email masuk terkait tiket yg udh terbayar,1,2026-12-15 21:42:20,negative,negative
-kacau banyak erornyaaa,2,2026-12-15 17:39:56,negative,negative
 server ampas,1,2026-12-15 17:07:31,negative,negative
 busuk bnyk bug ui berat,2,2026-12-15 16:37:54,negative,negative
 eror mulu sih bang heran daahh bagusan waktu pak johan dah plis perbaiki,1,2026-12-15 15:34:54,negative,negative
@@ -2796,38 +2830,3 @@ memudahkan aktivitas perkeretaapian,5,2026-08-24 22:44:21,positive,positive
 perjalanan nyaman aman tenang,5,2026-08-24 21:38:15,positive,positive
 di perbaiki error error mulu capek bolak balik ngisi data mau pesen tiket aja ribett bangett,1,2026-08-24 14:56:06,negative,negative
 sangattt buruk bisa gunakan,1,2026-08-24 14:24:11,negative,negative
-dasar apk sampah,1,2026-08-24 12:31:27,negative,negative
-aplikasi error mendaftar jadi member buat pesanan tiket ka mohon segera perhatikan perbaikan secepatnya agar di pergunakan segera terimakasih,1,2026-08-24 12:08:26,negative,positive
-sangat buruk bisa pesan tiket sering eror suruh upgrade basic pas upgrade nokor telah terdaftar tetep eror bisa digunakan paraaaah,1,2026-08-24 10:44:15,negative,negative
-sering eror bisa digunakan memesan tiket,1,2026-08-24 10:16:57,negative,negative
-terima kasih mempermudah proses refund semoga tranferan berjalan jadwal,4,2026-08-24 10:05:08,positive,positive
-puass,5,2026-08-24 07:23:44,positive,positive
-memuaskan,5,2026-08-24 06:36:27,positive,positive
-aplikasi baru digunakan error padahal baru download daftar kereta nya kyc pesen tiket nya kursi tinggal waktu dicekout bayar bisa terus waktu dikasih durasi menit kalau cepat cepat hangus justru membuat jelek harusnya masa habis pembayaran nya dikasih x jam bukan menit iya kalau aplikasi lancar orang apk error terus gitu gimana mau digunakan dihubungkan nya sulit malah diulang yg bikin konsumen kecewa,1,2026-08-24 06:10:57,negative,negative
-bagis,5,2026-08-24 06:06:06,positive,positive
-mantab,4,2026-08-24 04:22:47,positive,positive
-jdi nga buka sana di dounlod lgi,5,2026-08-24 03:57:49,positive,positive
-di perbaiki aplikasi nya masa ngelag mulu,1,2026-08-24 02:08:32,negative,negative
-mantap,5,2026-08-24 01:33:03,positive,positive
-durasi waktu pembayaran terlalu cepat beda dg via website kai,2,2026-08-24 01:10:36,negative,positive
-bagus sekali,5,2026-08-23 23:15:15,positive,positive
-,5,2026-08-23 19:05:28,positive,positive
-kai access punya jadwalnya ga lengkap padahal hp ade lengkap masa pesen tiket pake hp ade krna jadwal lebih banyak hp sementara jadwal hp satu ga,2,2026-08-23 16:40:48,negative,negative
-nyaman on tim,5,2026-08-23 16:03:13,positive,positive
-good job,5,2026-08-23 13:49:21,positive,positive
-mantap,5,2026-08-23 13:33:24,positive,positive
-bagus,4,2026-08-23 11:34:00,positive,positive
-ini bug pesan loket lokal pilih kerete dilanjutkan bayar pesan merah atas no matching properti id jadi ke stasiun pesan tiket lokal hp saya model lama kai buatkan policy kopor yg bisa masuk bagasi ukuran yg paling besar dibatasi sebuah bikin penumpang tidak kebagian bagasi jika tidak diatur bijak yg bisa kompartemen bagasi kereta paling belakang,4,2026-08-23 10:23:40,positive,negative
-bagus pembelian tiketnya bisa reschedule,5,2026-08-23 09:51:27,positive,negative
-memudah,5,2026-08-23 09:23:13,positive,positive
-ribet banget ni apk gabisa satset,1,2026-08-23 06:53:23,negative,negative
-goood,5,2026-08-23 06:48:52,positive,positive
-aplikasi aneh pake ngedaftar aja udah susah,1,2026-08-23 03:19:15,negative,negative
-aplikasi mudah digunakan jadwal kereta jelas pengaturan kursi dipilih,5,2026-08-23 03:16:16,positive,positive
-sangat membantu,5,2026-08-23 03:11:49,positive,positive
-performa aplikasi buruk beli tiket lrt registrasi emoney aja ga perlu registrasi udah coba registrasi pilih tujuan destinasi klik bayar berkali kali ga respon lalu berasumsi aktifkan kaipay registrasi aktivasi haduh pas udah aktif kaipaynya top up gagal abis baru tau dipengaturan ternyata bisa pake metode pembayaran harusnya bisa diganti pas beli tiket ga usah berangkat pengaturan masalahnya error jga pas gnti ovo hmm,1,2026-08-23 01:59:44,negative,negative
-sangat membantuu kalau punya stasiun jauh semua,5,2026-08-23 01:51:41,positive,negative
-bagus sangat membantu calon penumpang kereta mudah penggunaannya,5,2026-08-23 00:11:30,positive,positive
-kai selalu jadi andalan maju terus kai,5,2026-08-23 00:00:16,positive,positive
-pengembalian dana nya lama bgt asliii sihhh,1,2026-08-22 17:39:30,negative,negative
-mantap,5,2026-08-22 16:16:49,positive,positive
